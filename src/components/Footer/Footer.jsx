@@ -1,0 +1,21 @@
+import React from "react";
+import Logo from "../../assets/logo.png";
+import { FaFacebook, FaInstagram, FaLinkedin } from "react-icons/fa";
+import { motion } from "framer-motion";
+
+const Footer = () => {
+  return (
+    <motion.footer initial={{ opacity: 0 }} whileInView={{ opacity: 1 }}>
+      <div className="container py-20 flex flex-col md:flex-row md:items-center justify-between gap-10">
+        {/* brand info */}
+        <div className="space-y-4">
+          <p className="text-gray-400 xl:max-w-[400px]">
+            Không cần đi đâu xa. Ở đâu có nhau, ở đó là nhà
+          </p>
+        </div>
+      </div>
+    </motion.footer>
+  );
+};
+
+export default Footer;
