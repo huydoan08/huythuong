@@ -15,9 +15,13 @@ const Hero = () => {
               variants={SlideUp(0.5)}
               whileInView={"animate"}
               initial="initial"
-              className="flex text-4xl font-bold text-pink-500 whitespace-nowrap"
+              className="text-5xl font-bold text-pink-500 whitespace-nowrap"
             >
-              <span className="mr-5">Văn Huy</span>   <BiHeart/>  <span className="ml-5"> Huyền Thương</span>
+              <div className="flex flex-col items-center ">
+                <span >Văn Huy</span>
+                <BiHeart />
+                <span > Huyền Thương</span>
+              </div>
             </motion.h1>
             <motion.p
               variants={SlideUp(0.4)}
